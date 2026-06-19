@@ -1,0 +1,16 @@
+{
+  "name": "everwed",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend",
+    "lint:frontend": "npm run lint --prefix frontend",
+    "test:backend": "cd backend && mvnw.cmd test",
+    "dev:backend": "cd backend && mvnw.cmd spring-boot:run",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "verify": "npm run lint:frontend && npm run build:frontend && npm run test:backend"
+  }
+}
+
